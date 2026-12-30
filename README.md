@@ -144,6 +144,7 @@
 | [0633-sum-of-square-numbers](https://github.com/Muskanpoddar/Leet-Code-Problems/tree/master/0633-sum-of-square-numbers) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Muskanpoddar/Leet-Code-Problems/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [1621-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/Muskanpoddar/Leet-Code-Problems/tree/master/1621-number-of-subsequences-that-satisfy-the-given-sum-condition) |
+| [1978-minimum-adjacent-swaps-to-reach-the-kth-smallest-number](https://github.com/Muskanpoddar/Leet-Code-Problems/tree/master/1978-minimum-adjacent-swaps-to-reach-the-kth-smallest-number) |
 | [1988-minimize-maximum-pair-sum-in-array](https://github.com/Muskanpoddar/Leet-Code-Problems/tree/master/1988-minimize-maximum-pair-sum-in-array) |
 | [2551-apply-operations-to-an-array](https://github.com/Muskanpoddar/Leet-Code-Problems/tree/master/2551-apply-operations-to-an-array) |
 | [2707-merge-two-2d-arrays-by-summing-values](https://github.com/Muskanpoddar/Leet-Code-Problems/tree/master/2707-merge-two-2d-arrays-by-summing-values) |
@@ -285,6 +286,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Muskanpoddar/Leet-Code-Problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0410-split-array-largest-sum](https://github.com/Muskanpoddar/Leet-Code-Problems/tree/master/0410-split-array-largest-sum) |
 | [1966-frequency-of-the-most-frequent-element](https://github.com/Muskanpoddar/Leet-Code-Problems/tree/master/1966-frequency-of-the-most-frequent-element) |
+| [1978-minimum-adjacent-swaps-to-reach-the-kth-smallest-number](https://github.com/Muskanpoddar/Leet-Code-Problems/tree/master/1978-minimum-adjacent-swaps-to-reach-the-kth-smallest-number) |
 | [1988-minimize-maximum-pair-sum-in-array](https://github.com/Muskanpoddar/Leet-Code-Problems/tree/master/1988-minimize-maximum-pair-sum-in-array) |
 ## Sliding Window
 |  |
@@ -323,6 +325,7 @@
 | [0556-next-greater-element-iii](https://github.com/Muskanpoddar/Leet-Code-Problems/tree/master/0556-next-greater-element-iii) |
 | [1250-longest-common-subsequence](https://github.com/Muskanpoddar/Leet-Code-Problems/tree/master/1250-longest-common-subsequence) |
 | [1651-shuffle-string](https://github.com/Muskanpoddar/Leet-Code-Problems/tree/master/1651-shuffle-string) |
+| [1978-minimum-adjacent-swaps-to-reach-the-kth-smallest-number](https://github.com/Muskanpoddar/Leet-Code-Problems/tree/master/1978-minimum-adjacent-swaps-to-reach-the-kth-smallest-number) |
 | [2134-maximize-the-confusion-of-an-exam](https://github.com/Muskanpoddar/Leet-Code-Problems/tree/master/2134-maximize-the-confusion-of-an-exam) |
 | [2186-count-vowel-substrings-of-a-string](https://github.com/Muskanpoddar/Leet-Code-Problems/tree/master/2186-count-vowel-substrings-of-a-string) |
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Muskanpoddar/Leet-Code-Problems/tree/master/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
